@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <title>Junior Dev Onboarding</title>
 
-        <style>
+        <style> 
             body {
                 margin: 0;
                 padding: 0;
@@ -18,8 +18,8 @@
                 font-family Arial, Helvetica, sans-serif;
             }
 
-            .card {
-                background-color: #eca6e7ff;
+            .card { 
+                background-color: rgba(236, 166, 231, 0.88);
                 width: 350px;
                 padding: 25px;
                 border-radius: 10px;
